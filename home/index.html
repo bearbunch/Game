@@ -51,7 +51,7 @@ function connect() {
     return;
   }
 
-  const url = `wss://${host}:8443`;
+  const url = `ws://${host}:8443`;
   console.log("Connecting to", url);
 
   ws = new WebSocket(url);
